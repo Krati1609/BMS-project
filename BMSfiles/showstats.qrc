@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/showstatsimg">
+        <file>showstats.jpeg</file>
+    </qresource>
+</RCC>

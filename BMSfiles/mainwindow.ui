@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1174</width>
+    <height>619</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="tabShape">
+   <enum>QTabWidget::TabShape::Rounded</enum>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">#centralwidget{
+background-image: url(&quot;C:/Users/tejas/OneDrive/Desktop/BMSproject/img1.jpeg&quot;);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+
+QLabel, QPushButton {
+    background: none;
+    background-color: rgba(255, 255, 255, 0.9);
+}</string>
+   </property>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>390</x>
+      <y>20</y>
+      <width>331</width>
+      <height>81</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>French Script MT</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="autoFillBackground">
+     <bool>false</bool>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    background-color: white;
+    color: black;
+    font-family: &quot;French Script MT&quot;;
+    font-size: 48px;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 10px;
+    border: 2px solid #000000;
+}</string>
+    </property>
+    <property name="text">
+     <string>Reader's Odyssey</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="addBookButton">
+    <property name="geometry">
+     <rect>
+      <x>200</x>
+      <y>200</y>
+      <width>221</width>
+      <height>81</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Times New Roman</family>
+      <pointsize>18</pointsize>
+      <italic>true</italic>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="acceptDrops">
+     <bool>false</bool>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    border: 2px solid #555;
+    border-radius: 8px;
+    background-color: #f2f2f2;
+	color: rgb(0, 0, 0);
+    padding: 6px 12px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #e0e0e0;
+    border-color: #222;
+}
+
+QPushButton:pressed {
+    background-color: #d0d0d0;
+    border-color: #000;
+}</string>
+    </property>
+    <property name="text">
+     <string>Add Book</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="viewBooksButton">
+    <property name="geometry">
+     <rect>
+      <x>450</x>
+      <y>200</y>
+      <width>231</width>
+      <height>81</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Times New Roman</family>
+      <pointsize>18</pointsize>
+      <italic>true</italic>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    border: 2px solid #555;
+    border-radius: 8px;
+    background-color: #f2f2f2;
+	color: rgb(0, 0, 0);
+    padding: 6px 12px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #e0e0e0;
+    border-color: #222;
+}
+
+QPushButton:pressed {
+    background-color: #d0d0d0;
+    border-color: #000;
+}</string>
+    </property>
+    <property name="text">
+     <string>View Books 
+Collection</string>
+    </property>
+    <property name="checkable">
+     <bool>false</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="markReadButton">
+    <property name="geometry">
+     <rect>
+      <x>710</x>
+      <y>200</y>
+      <width>211</width>
+      <height>81</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Times New Roman</family>
+      <pointsize>18</pointsize>
+      <italic>true</italic>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    border: 2px solid #555;
+    border-radius: 8px;
+    background-color: #f2f2f2;
+	color: rgb(0, 0, 0);
+    padding: 6px 12px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #e0e0e0;
+    border-color: #222;
+}
+
+QPushButton:pressed {
+    background-color: #d0d0d0;
+    border-color: #000;
+}</string>
+    </property>
+    <property name="text">
+     <string>Mark As Read</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="showStatsButton">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>310</y>
+      <width>221</width>
+      <height>81</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Times New Roman</family>
+      <pointsize>18</pointsize>
+      <italic>true</italic>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    border: 2px solid #555;
+    border-radius: 8px;
+    background-color: #f2f2f2;
+	color: rgb(0, 0, 0);
+    padding: 6px 12px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #e0e0e0;
+    border-color: #222;
+}
+
+QPushButton:pressed {
+    background-color: #d0d0d0;
+    border-color: #000;
+}</string>
+    </property>
+    <property name="text">
+     <string>Show Stats</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="exitButton">
+    <property name="geometry">
+     <rect>
+      <x>600</x>
+      <y>310</y>
+      <width>211</width>
+      <height>81</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Times New Roman</family>
+      <pointsize>18</pointsize>
+      <italic>true</italic>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    border: 2px solid #555;
+    border-radius: 8px;
+    background-color: #f2f2f2;
+	color: rgb(0, 0, 0);
+    padding: 6px 12px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #e0e0e0;
+    border-color: #222;
+}
+
+QPushButton:pressed {
+    background-color: #d0d0d0;
+    border-color: #000;
+}</string>
+    </property>
+    <property name="text">
+     <string>Exit</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelQuote">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>480</y>
+      <width>851</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Times New Roman</family>
+      <pointsize>18</pointsize>
+      <italic>true</italic>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(0, 0, 0);
+border: 2px solid #555;
+    border-radius: 8px;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignCenter</set>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="searchBookButton">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>140</y>
+      <width>231</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    border: 2px solid #555;
+    border-radius: 8px;
+    background-color: #f2f2f2;
+	color: rgb(0, 0, 0);
+    padding: 6px 12px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #e0e0e0;
+    border-color: #222;
+}
+
+QPushButton:pressed {
+    background-color: #d0d0d0;
+    border-color: #000;
+}</string>
+    </property>
+    <property name="text">
+     <string>Search Book</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="deleteBookButton">
+    <property name="geometry">
+     <rect>
+      <x>580</x>
+      <y>140</y>
+      <width>221</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    border: 2px solid #555;
+    border-radius: 8px;
+    background-color: #f2f2f2;
+	color: rgb(0, 0, 0);
+    padding: 6px 12px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #e0e0e0;
+    border-color: #222;
+}
+
+QPushButton:pressed {
+    background-color: #d0d0d0;
+    border-color: #000;
+}</string>
+    </property>
+    <property name="text">
+     <string>Delete Book</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1174</width>
+     <height>25</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

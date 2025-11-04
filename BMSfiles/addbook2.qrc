@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/addbookimg2">
+        <file>addbook2.jpeg</file>
+    </qresource>
+</RCC>

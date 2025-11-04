@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/markasreadimg">
+        <file>markasread.jpeg</file>
+    </qresource>
+</RCC>

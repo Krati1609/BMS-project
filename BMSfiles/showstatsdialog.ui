@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>showstatsdialog</class>
+ <widget class="QDialog" name="showstatsdialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>499</width>
+    <height>372</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-image: url(&quot;C:/Users/tejas/OneDrive/Desktop/BMSproject/showstats.jpeg&quot;); /* Path to your image */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    border-radius: 15px;
+}
+
+QLabel {
+    color: black;
+}
+
+QLineEdit {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 4px 6px;
+}
+
+QPushButton {
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 6px 10px;
+}
+
+QPushButton:hover {
+    background-color: #574bff;
+}</string>
+  </property>
+  <widget class="QLabel" name="labelTotalBooks">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>80</y>
+     <width>421</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Times New Roman</family>
+     <pointsize>14</pointsize>
+     <italic>false</italic>
+     <fontweight>Medium</fontweight>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgba(255, 255, 255, 180);
+border-radius: 10px;
+padding: 4px;
+color: #000;
+font-weight: 500;</string>
+   </property>
+   <property name="text">
+    <string>Total Books:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="labelReadBooks">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>140</y>
+     <width>421</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Times New Roman</family>
+     <pointsize>14</pointsize>
+     <italic>false</italic>
+     <fontweight>Medium</fontweight>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgba(255, 255, 255, 180);
+border-radius: 10px;
+padding: 4px;
+color: #000;
+font-weight: 500;</string>
+   </property>
+   <property name="text">
+    <string>Books Read: </string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="labelUnreadBooks">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>200</y>
+     <width>421</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Times New Roman</family>
+     <pointsize>14</pointsize>
+     <italic>false</italic>
+     <fontweight>Medium</fontweight>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgba(255, 255, 255, 180);
+border-radius: 10px;
+padding: 4px;
+color: #000;
+font-weight: 500;</string>
+   </property>
+   <property name="text">
+    <string>Books Unread:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="labelRecentBook">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>260</y>
+     <width>421</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Times New Roman</family>
+     <pointsize>14</pointsize>
+     <italic>false</italic>
+     <fontweight>Medium</fontweight>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgba(255, 255, 255, 180);
+border-radius: 10px;
+padding: 4px;
+color: #000;
+font-weight: 500;</string>
+   </property>
+   <property name="text">
+    <string>Most Recently Read Book:</string>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_5">
+   <property name="geometry">
+    <rect>
+     <x>190</x>
+     <y>10</y>
+     <width>91</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Times New Roman</family>
+     <pointsize>18</pointsize>
+     <italic>true</italic>
+     <fontweight>Medium</fontweight>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgba(255, 255, 255, 180);
+border-radius: 10px;
+padding: 4px;
+color: #000;
+font-weight: 500;</string>
+   </property>
+   <property name="text">
+    <string>Stats</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
